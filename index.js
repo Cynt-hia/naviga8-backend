@@ -5,6 +5,10 @@ require("dotenv").config();
 
 const app = express();
 
+app.get("/", (req, res) => {
+  res.send("Backend is running!");
+});
+
 // ====== MIDDLEWARE ======
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
